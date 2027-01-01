@@ -1,0 +1,6 @@
+{
+  "name": "Ishan Music",
+  "description": "Online audio streaming powered by YouTube Data API v3 with optional Google Sign-In, background playback via Media3, and local Room library.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
